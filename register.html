@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | PurpleBloom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Purple<span>Bloom</span></h1>
+                <p class="tagline">Where Beauty Blossoms</p>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="haircare.html">Hair Care</a></li>
+                    <li><a href="makeup.html">Make Up</a></li>
+                    <li><a href="skincare.html">Skin Care</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="wishlist.html">Wishlist</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-container">
+            <h2>Create Your Account</h2>
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="reg-name">Full Name</label>
+                    <input type="text" id="reg-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email Address</label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" required minlength="8">
+                    <small class="password-hint">Minimum 8 characters</small>
+                </div>
+                <div class="form-group">
+                    <label for="reg-confirm-password">Confirm Password</label>
+                    <input type="password" id="reg-confirm-password" required>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="reg-newsletter" checked>
+                    <label for="reg-newsletter">Subscribe to our newsletter</label>
+                </div>
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="reg-terms" required>
+                    <label for="reg-terms">I agree to the <a href="terms.html">Terms & Conditions</a></label>
+                </div>
+                <button type="submit" class="btn">Create Account</button>
+            </form>
+            <p class="auth-link">Already have an account? <a href="login.html">Login here</a></p>
+            <div class="social-login">
+                <p>Or register with:</p>
+                <div class="social-buttons">
+                  <a href="https://accounts.google.com/login" class="social-btn google-btn" target="_blank">
+                    <i class="fab fa-google"></i> Google
+                  </a>
+                  <a href="https://www.facebook.com/login" class="social-btn facebook-btn" target="_blank">
+                    <i class="fab fa-facebook-f"></i> Facebook
+                  </a>
+                </div>
+              </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- Same footer as other pages -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
